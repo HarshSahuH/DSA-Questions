@@ -68,6 +68,7 @@
 | [0057-insert-interval](https://github.com/HarshSahuH/DSA-Questions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/HarshSahuH/DSA-Questions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/HarshSahuH/DSA-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/HarshSahuH/DSA-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/HarshSahuH/DSA-Questions/tree/master/0135-candy) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/HarshSahuH/DSA-Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/HarshSahuH/DSA-Questions/tree/master/0162-find-peak-element) |
@@ -111,6 +112,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HarshSahuH/DSA-Questions/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/HarshSahuH/DSA-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/HarshSahuH/DSA-Questions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/HarshSahuH/DSA-Questions/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/HarshSahuH/DSA-Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -380,6 +382,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/HarshSahuH/DSA-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [1267-count-servers-that-communicate](https://github.com/HarshSahuH/DSA-Questions/tree/master/1267-count-servers-that-communicate) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |

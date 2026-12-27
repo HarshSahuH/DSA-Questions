@@ -69,6 +69,7 @@
 | [0056-merge-intervals](https://github.com/HarshSahuH/DSA-Questions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/HarshSahuH/DSA-Questions/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/HarshSahuH/DSA-Questions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/HarshSahuH/DSA-Questions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/HarshSahuH/DSA-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/HarshSahuH/DSA-Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/HarshSahuH/DSA-Questions/tree/master/0135-candy) |
@@ -235,6 +236,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/HarshSahuH/DSA-Questions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/HarshSahuH/DSA-Questions/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/HarshSahuH/DSA-Questions/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/HarshSahuH/DSA-Questions/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/HarshSahuH/DSA-Questions/tree/master/0494-target-sum) |
 ## Divide and Conquer
@@ -345,6 +347,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/HarshSahuH/DSA-Questions/tree/master/0078-subsets) |
 | [0645-set-mismatch](https://github.com/HarshSahuH/DSA-Questions/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HarshSahuH/DSA-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Stack

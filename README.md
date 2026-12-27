@@ -24,6 +24,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/HarshSahuH/DSA-Questions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/HarshSahuH/DSA-Questions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/HarshSahuH/DSA-Questions/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/HarshSahuH/DSA-Questions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/HarshSahuH/DSA-Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/HarshSahuH/DSA-Questions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HarshSahuH/DSA-Questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/HarshSahuH/DSA-Questions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -168,6 +170,7 @@
 | [3360-stone-removal-game](https://github.com/HarshSahuH/DSA-Questions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/HarshSahuH/DSA-Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/HarshSahuH/DSA-Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/HarshSahuH/DSA-Questions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
